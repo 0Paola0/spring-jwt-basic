@@ -4,7 +4,8 @@ package sv.edu.udb.dto;
 
 public class AuthResponse {
     private String token;
-    public AuthResponse(String token) {
+
+    public AuthResponse(String token, String refreshToken) {
         this.token = token;
     }
     public String getToken() {
